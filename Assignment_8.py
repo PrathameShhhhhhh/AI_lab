@@ -1,8 +1,8 @@
 low = 1                             # Smallest possible number
-high = 100                          # Largest possible number
+high = 10                         # Largest possible number
 attempts = 0                        # Count guesses
  
-print("Think of a number between 1 and 100.")
+print("Think of a number between 1 and 10.")
 print("I will try to guess it!")
 while low <= high:
     guess = (low + high) // 2        # Guess the middle number

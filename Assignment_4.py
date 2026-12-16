@@ -5,7 +5,7 @@ start = ((3, 2, 1), (), ())        # All disks on A; last item is top
 goal = ((), (), (3, 2, 1))         # All disks must reach C
 queue = deque([(start, [])])       # (arrangement, moves to reach it)
 visited = {start}                  # Do not explore states twice
- 
+
 while queue:
     state, path = queue.popleft()   # Explore oldest state first
     if state == goal:
@@ -24,9 +24,12 @@ while queue:
             disk = state[source][-1]  # The top disk
             if state[target] and state[target][-1] < disk:
                 continue           # Cannot put larger on smaller
+            
             new_state = [list(rod) for rod in state]
+            
             new_state[source].pop()       # Lift disk
             new_state[target].append(disk)  # Place disk
+            
             new_state = tuple(tuple(rod) for rod in new_state)
             if new_state not in visited:
                 visited.add(new_state)

@@ -3,7 +3,7 @@ print("Bot: Type 'bye' to exit.")
  
 while True:
     message = input("You: ").lower().strip()  # Read user's text
-    if message == "bye":
+    if "bye" in message :
         print("Bot: Goodbye! Have a nice day!")
         break                         # End conversation
     elif "hello" in message or message == "hi":
@@ -11,7 +11,7 @@ while True:
     elif "how are you" in message:
         print("Bot: I am fine. Thank you!")
     elif "your name" in message:
-        print("Bot: I am a simple chatbot.")
+        print("Bot: I am a nigga.")
     elif "what is ai" in message:
         print("Bot: AI stands for Artificial Intelligence.")
     else:
